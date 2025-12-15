@@ -1,0 +1,154 @@
+/* Text Size Variations */
+:root[data-text-size="small"] {
+  --base-font-size: 0.875rem; /* 14px */
+  --heading-multiplier: 1;
+}
+
+:root[data-text-size="medium"] {
+  --base-font-size: 1rem; /* 16px */
+  --heading-multiplier: 1.125;
+}
+
+:root[data-text-size="large"] {
+  --base-font-size: 1.125rem; /* 18px */
+  --heading-multiplier: 1.25;
+}
+
+:root[data-text-size="extra large"] {
+  --base-font-size: 1.25rem; /* 20px */
+  --heading-multiplier: 1.375;
+}
+
+/* Apply text size */
+:root[data-text-size] body {
+  font-size: var(--base-font-size);
+}
+
+:root[data-text-size] h1 {
+  font-size: calc(var(--base-font-size) * 1.5 * var(--heading-multiplier));
+}
+
+:root[data-text-size] h2 {
+  font-size: calc(var(--base-font-size) * 1.25 * var(--heading-multiplier));
+}
+
+:root[data-text-size] h3 {
+  font-size: calc(var(--base-font-size) * 1.125 * var(--heading-multiplier));
+}
+
+/* High Contrast Mode */
+:root[data-high-contrast="true"] {
+  --contrast-bg: #000000;
+  --contrast-text: #ffffff;
+  --contrast-border: #ffffff;
+  --contrast-accent: #00ff00;
+}
+
+:root[data-high-contrast="true"] body {
+  background: var(--contrast-bg) !important;
+  color: var(--contrast-text) !important;
+}
+
+:root[data-high-contrast="true"] .bg-slate-900,
+:root[data-high-contrast="true"] .bg-slate-800,
+:root[data-high-contrast="true"] .bg-slate-700 {
+  background-color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+:root[data-high-contrast="true"] .text-slate-400,
+:root[data-high-contrast="true"] .text-slate-300 {
+  color: #ffffff !important;
+}
+
+:root[data-high-contrast="true"] .text-teal-400 {
+  color: #00ff00 !important;
+}
+
+/* Enhanced Focus Indicators */
+:root[data-enhanced-focus="true"] *:focus,
+:root[data-enhanced-focus="true"] *:focus-visible {
+  outline: 4px solid #14b8a6 !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.3) !important;
+}
+
+:root[data-enhanced-focus="true"] button:focus,
+:root[data-enhanced-focus="true"] a:focus,
+:root[data-enhanced-focus="true"] input:focus,
+:root[data-enhanced-focus="true"] select:focus,
+:root[data-enhanced-focus="true"] textarea:focus {
+  outline: 4px solid #14b8a6 !important;
+  outline-offset: 2px !important;
+}
+
+/* Increased Text Spacing */
+:root[data-increased-spacing="true"] {
+  --spacing-multiplier: 1.5;
+}
+
+:root[data-increased-spacing="true"] body {
+  line-height: 1.8 !important;
+  letter-spacing: 0.05em !important;
+}
+
+:root[data-increased-spacing="true"] p,
+:root[data-increased-spacing="true"] div,
+:root[data-increased-spacing="true"] span {
+  line-height: 1.8 !important;
+  letter-spacing: 0.05em !important;
+}
+
+:root[data-increased-spacing="true"] button,
+:root[data-increased-spacing="true"] a {
+  padding: calc(0.5rem * var(--spacing-multiplier)) calc(1rem * var(--spacing-multiplier)) !important;
+}
+
+/* Screen Reader Optimizations */
+:root[data-screen-reader="true"] .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Color Blind Modes - Protanopia (Red-Green) */
+:root[data-color-blind-mode="protanopia-(red-green)"] {
+  filter: url('#protanopia-filter');
+}
+
+:root[data-color-blind-mode="protanopia-(red-green)"] .text-red-400,
+:root[data-color-blind-mode="protanopia-(red-green)"] .text-red-500,
+:root[data-color-blind-mode="protanopia-(red-green)"] .bg-red-500 {
+  filter: brightness(1.2) hue-rotate(180deg);
+}
+
+:root[data-color-blind-mode="protanopia-(red-green)"] .text-green-400,
+:root[data-color-blind-mode="protanopia-(red-green)"] .text-teal-400 {
+  filter: brightness(1.3) saturate(1.5);
+}
+
+/* Deuteranopia (Red-Green) */
+:root[data-color-blind-mode="deuteranopia-(red-green)"] {
+  filter: url('#deuteranopia-filter');
+}
+
+:root[data-color-blind-mode="deuteranopia-(red-green)"] .text-red-400,
+:root[data-color-blind-mode="deuteranopia-(red-green)"] .bg-red-500 {
+  filter: brightness(1.3) hue-rotate(60deg);
+}
+
+/* Tritanopia (Blue-Yellow) */
+:root[data-color-blind-mode="tritanopia-(blue-yellow)"] {
+  filter: url('#tritanopia-filter');
+}
+
+:root[data-color-blind-mode="tritanopia-(blue-yellow)"] .text-blue-400,
+:root[data-color-blind-mode="tritanopia-(blue-yellow)"] .text-yellow-400 {
+  filter: brightness(1.4) saturate(1.3);
+}

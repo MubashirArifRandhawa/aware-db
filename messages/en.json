@@ -1,0 +1,79 @@
+{
+  "common": {
+    "home": "Home",
+    "trends": "Trends",
+    "post": "Post",
+    "profile": "Profile",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "header": {
+    "title": "Aware",
+    "tagline": "Learn • Share • Stay Secure"
+  },
+  "profile": {
+    "activeSince": "Active since",
+    "posts": "Posts",
+    "likes": "Likes",
+    "badges": "Badges",
+    "settings": "Settings",
+    "privacySettings": "Privacy Settings",
+    "feedPreferences": "Feed Preferences",
+    "locationLanguage": "Location & Language",
+    "notifications": "Notifications",
+    "experienceMode": "Experience Mode",
+    "accessibility": "Accessibility",
+    "customFeed": "Custom Feed",
+    "logout": "Log Out"
+  },
+  "privacy": {
+    "title": "Privacy Settings",
+    "profileVisibility": "Profile Visibility",
+    "public": "Public",
+    "friendsOnly": "Friends Only",
+    "private": "Private",
+    "showPostsTo": "Show Posts to",
+    "whoCanContact": "Who Can Contact You",
+    "showActivityStatus": "Show Activity Status",
+    "activityStatusDesc": "Let others see when you're active",
+    "dataSharing": "Data Sharing",
+    "dataSharingDesc": "Share anonymous usage data"
+  },
+  "location": {
+    "title": "Location & Language",
+    "locationSettings": "Location Settings",
+    "country": "Country/Region",
+    "city": "City",
+    "languagePreferences": "Language Preferences",
+    "appLanguage": "App Language",
+    "contentLanguage": "Content Language",
+    "timeDate": "Time & Date",
+    "timeZone": "Time Zone",
+    "use24Hour": "Use 24-hour format",
+    "locationServices": "Location Services",
+    "locationServicesDesc": "Show local threats & events"
+  },
+  "createPost": {
+    "title": "Create Post",
+    "subtitle": "Share your experience to help others",
+    "postType": "Post Type",
+    "warning": "Warning",
+    "story": "Story",
+    "tip": "Tip",
+    "titleLabel": "Title",
+    "titlePlaceholder": "Enter title...",
+    "description": "Description",
+    "descriptionPlaceholder": "Share your experience, warning, or tip...",
+    "tags": "Tags (max 5)",
+    "tagsPlaceholder": "Add tags... (Press Enter or comma)",
+    "threatLevel": "Threat Level",
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "screenshot": "Screenshot (Optional)",
+    "privacy": "Privacy",
+    "postAnonymously": "Post Anonymously",
+    "publish": "Publish Post",
+    "publishing": "Publishing..."
+  }
+}

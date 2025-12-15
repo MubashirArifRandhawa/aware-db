@@ -1,0 +1,79 @@
+{
+  "common": {
+    "home": "ہوم",
+    "trends": "ٹرینڈز",
+    "post": "پوسٹ",
+    "profile": "پروفائل",
+    "cancel": "منسوخ کریں",
+    "save": "محفوظ کریں"
+  },
+  "header": {
+    "title": "آگاہ",
+    "tagline": "سیکھیں • شیئر کریں • محفوظ رہیں"
+  },
+  "profile": {
+    "activeSince": "فعال ہے",
+    "posts": "پوسٹس",
+    "likes": "لائکس",
+    "badges": "بیجز",
+    "settings": "ترتیبات",
+    "privacySettings": "رازداری کی ترتیبات",
+    "feedPreferences": "فیڈ کی ترجیحات",
+    "locationLanguage": "مقام اور زبان",
+    "notifications": "اطلاعات",
+    "experienceMode": "تجربے کا موڈ",
+    "accessibility": "رسائی",
+    "customFeed": "کسٹم فیڈ",
+    "logout": "لاگ آؤٹ"
+  },
+  "privacy": {
+    "title": "رازداری کی ترتیبات",
+    "profileVisibility": "پروفائل کی مرئیت",
+    "public": "عوامی",
+    "friendsOnly": "صرف دوست",
+    "private": "نجی",
+    "showPostsTo": "پوسٹس دکھائیں",
+    "whoCanContact": "کون رابطہ کر سکتا ہے",
+    "showActivityStatus": "سرگرمی کی حیثیت دکھائیں",
+    "activityStatusDesc": "دوسروں کو دیکھنے دیں جب آپ فعال ہیں",
+    "dataSharing": "ڈیٹا شیئرنگ",
+    "dataSharingDesc": "گمنام استعمال کا ڈیٹا شیئر کریں"
+  },
+  "location": {
+    "title": "مقام اور زبان",
+    "locationSettings": "مقام کی ترتیبات",
+    "country": "ملک/علاقہ",
+    "city": "شہر",
+    "languagePreferences": "زبان کی ترجیحات",
+    "appLanguage": "ایپ کی زبان",
+    "contentLanguage": "مواد کی زبان",
+    "timeDate": "وقت اور تاریخ",
+    "timeZone": "ٹائم زون",
+    "use24Hour": "24 گھنٹے کا فارمیٹ استعمال کریں",
+    "locationServices": "مقام کی خدمات",
+    "locationServicesDesc": "مقامی خطرات اور واقعات دکھائیں"
+  },
+  "createPost": {
+    "title": "پوسٹ بنائیں",
+    "subtitle": "دوسروں کی مدد کے لیے اپنا تجربہ شیئر کریں",
+    "postType": "پوسٹ کی قسم",
+    "warning": "انتباہ",
+    "story": "کہانی",
+    "tip": "تجویز",
+    "titleLabel": "عنوان",
+    "titlePlaceholder": "عنوان درج کریں...",
+    "description": "تفصیل",
+    "descriptionPlaceholder": "اپنا تجربہ، انتباہ، یا تجویز شیئر کریں...",
+    "tags": "ٹیگز (زیادہ سے زیادہ 5)",
+    "tagsPlaceholder": "ٹیگز شامل کریں... (Enter یا comma دبائیں)",
+    "threatLevel": "خطرے کی سطح",
+    "low": "کم",
+    "medium": "درمیانہ",
+    "high": "زیادہ",
+    "screenshot": "سکرین شاٹ (اختیاری)",
+    "privacy": "رازداری",
+    "postAnonymously": "گمنام طور پر پوسٹ کریں",
+    "publish": "پوسٹ شائع کریں",
+    "publishing": "شائع ہو رہا ہے..."
+  }
+}
